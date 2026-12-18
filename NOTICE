@@ -1,0 +1,9 @@
+npx Cache Audit
+Copyright 2026 Numoru
+
+This product includes software developed by Numoru (https://numoru.com).
+The npm cache and MCP client configs under examples/ are fictitious and contain no customer data
+or real credentials; no package tarballs are included.
+The bundled catalog is a snapshot of public malware advisories from the GitHub Advisory Database
+(published 2026-12-01 to 2026-12-18). This project is not affiliated with, endorsed by or
+sponsored by GitHub, npm or the Model Context Protocol project.

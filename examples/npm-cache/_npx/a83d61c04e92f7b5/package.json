@@ -1,0 +1,5 @@
+{
+  "dependencies": {
+    "tencent-pcmgr-mcp": "^1.0.9"
+  }
+}
